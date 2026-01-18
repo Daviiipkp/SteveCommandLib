@@ -6,12 +6,18 @@
   <version>1.0-SNAPSHOT</version>
   <name>Archetype - SteveCommandLib</name>
   <url>http://maven.apache.org</url>
+  <repositories>
+    <repository>
+      <id>jitpack.io</id>
+      <url>https://jitpack.io</url>
+    </repository>
+  </repositories>
 
   <dependencies>
     <dependency>
-      <groupId>com.daviipkp</groupId>
+      <groupId>com.github.Daviiipkp</groupId>
       <artifactId>SteveJsoning</artifactId>
-      <version>1.0-SNAPSHOT</version>
+      <version>1.0</version>
     </dependency>
   </dependencies>
   <build>
